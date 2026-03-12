@@ -2,7 +2,7 @@
   "name": "streamcommon/coding-standard",
   "description": "StreamCommon Team Coding Standard",
   "license": "BSD-3-Clause",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "keywords": [
     "streamcommon",
     "coding standard"
